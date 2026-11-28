@@ -150,7 +150,7 @@
     position:absolute;transform:translate(-50%,-50%);
     appearance:none;cursor:pointer;font-family:inherit;
     display:flex;flex-direction:column;align-items:center;gap:0;
-    min-width:54px;max-width:76px;
+    min-width:54px;max-width:none;white-space:nowrap;
     padding:5px 7px;border-radius:14px;
     background:rgba(255,253,250,.96);
     border:1.5px solid rgba(107,68,35,.16);
@@ -180,7 +180,6 @@
     0%,100%{transform:translate(-50%,-50%)}
     50%{transform:translate(-50%,calc(-50% - 4px))}
   }
-  .badge[data-part="hobby"]{max-width:86px}
   .map-wrap.motion-off .badge{animation:none}
 
   .hint{margin:9px 2px 0;font-size:11.5px;color:var(--muted);text-align:center}

@@ -150,17 +150,17 @@
     position:absolute;transform:translate(-50%,-50%);
     appearance:none;cursor:pointer;font-family:inherit;
     display:flex;flex-direction:column;align-items:center;gap:0;
-    max-width:86px;
-    padding:5px 8px;border-radius:14px;
+    min-width:54px;max-width:76px;
+    padding:5px 7px;border-radius:14px;
     background:rgba(255,253,250,.96);
     border:1.5px solid rgba(107,68,35,.16);
     box-shadow:0 4px 12px rgba(58,42,28,.16), 0 1px 0 rgba(255,255,255,.8) inset;
-    color:var(--brown);font-size:10.5px;font-weight:800;line-height:1.2;
+    color:var(--brown);font-size:11px;font-weight:800;line-height:1.2;
     text-align:center;letter-spacing:-.01em;
     animation:float 3.2s ease-in-out infinite;
     transition:transform .12s ease, box-shadow .12s ease;
   }
-  .badge .be{font-size:13px;line-height:1.1;display:block;margin-bottom:1px}
+  .badge .be{font-size:12px;line-height:1.1;display:block;margin-bottom:1px}
   .badge .bt{display:block}
   .badge:active{transform:translate(-50%,-50%) scale(.94)}
   .badge::after{
